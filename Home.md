@@ -1,4 +1,4 @@
-Welcome to the core wiki!
+Welcome to the harbour wiki!
 
 ## FAQ
 
