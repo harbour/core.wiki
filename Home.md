@@ -7,6 +7,6 @@ Welcome to the Harbour wiki!
    * [Answer 2](https://groups.google.com/d/msg/harbour-users/Ro99f8S6my0/KvfjhCx_jE4J)
 
 ### Q: Does there exist any documentation about Harbour?
-   * [Yes! Please see **Harbour Reference Guide**](https://harbour.github.io/doc/)
-   * [See also these links...](https://github.com/Petewg/harbour-core/wiki/References)
+   * [Yes! Please see **<u>Harbour Reference Guide</u>**](https://harbour.github.io/doc/)
+   * [See also <u>these links</u>...](https://github.com/Petewg/harbour-core/wiki/References)
 
